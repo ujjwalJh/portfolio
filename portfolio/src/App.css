@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap");
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+
+  font-family: "Outfit", sans-serif;
+
+  background: linear-gradient(
+    to bottom,
+    #000000 0%,
+    #020202 20%,
+    #050608 45%,
+    #090b0f 70%,
+    #0d1117 100%
+  );
+
+  background-attachment: fixed;
+
+  color: white;
+
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+}
